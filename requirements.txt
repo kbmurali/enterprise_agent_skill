@@ -1,0 +1,8 @@
+# Core (the self-test needs only these three)
+langchain-core>=0.3
+pydantic>=2
+pyyaml>=6
+
+# For the live agent (demo.py without --selftest)
+langgraph>=0.2.50
+langchain-anthropic>=0.3
